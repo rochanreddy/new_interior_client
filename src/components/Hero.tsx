@@ -20,7 +20,7 @@ const Hero = () => {
       <div className="relative z-10 container mx-auto px-6 lg:px-12 text-center">
         <div className="max-w-5xl mx-auto">
           <h1 className="text-6xl md:text-7xl lg:text-8xl font-bold text-white mb-8 tracking-tight leading-none">
-            Contemporary<br />Living
+              Modern<br />Living
           </h1>
           <p className="text-xl md:text-2xl text-white/90 mb-12 max-w-2xl mx-auto leading-relaxed">
             Spaces that harmonize aesthetics and functionality, where modern design meets timeless elegance
